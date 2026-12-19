@@ -44,4 +44,4 @@ I also used AI extensively as a development resource, particularly during backen
 
 One of the biggest takeaways was seeing how concepts learned in the classroom translate into an actual working application.
 
-**Project Status:** Ongoing development and maintenance.
+**Project Status:** Fully functional, event registrations are submitted and stored in Supabase, and payments are processed securely through Square.
